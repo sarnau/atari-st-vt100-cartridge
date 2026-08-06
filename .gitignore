@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Ghidra project lock files and scratch databases -- these are per-session
+# state.  A clone containing a stale lock will refuse to open in Ghidra.
+*.lock
+*.lock~
+VT100.rep/**/tmp*.ps
